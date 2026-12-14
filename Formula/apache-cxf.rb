@@ -1,8 +1,8 @@
 class ApacheCxf < Formula
   desc "Apache CXF - an open source services framework"
   homepage "https://cxf.apache.org"
-  url "https://archive.apache.org/dist/cxf/4.2.4/apache-cxf-4.2.4.tar.gz"
-  sha256 "5e7a8d958923e43567307a0fb8acfc2159ed14ca8598523e61e3c51eb7a206a3"
+  url "https://archive.apache.org/dist/cxf/4.2.5/apache-cxf-4.2.5.tar.gz"
+  sha256 "c4a168de4c199c76c76afd3dd9356b9622db9a2e13d6af3913363771eb1c15c1"
   license "Apache-2.0"
 
   livecheck do
