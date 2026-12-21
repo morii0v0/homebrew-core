@@ -11,8 +11,8 @@ class Alist < Formula
     strategy :github_latest
   end
 
-  url "https://github.com/AlistGo/alist/releases/download/v3.69.0/alist-darwin-arm64.tar.gz"
-  sha256 "ba7f2a38ae490e41385ae40760ec1a31ccfcf5256e494c6f8ecac2fb4218ad3d"
+  url "https://github.com/AlistGo/alist/releases/download/v3.70.0/alist-darwin-arm64.tar.gz"
+  sha256 "a3f4a68d29c9623c51bc22725f60c37800c01e343260c99de64c33d25ccf4303"
 
   on_intel do
     url "https://github.com/AlistGo/alist/releases/download/v3.60.0/alist-darwin-amd64.tar.gz"
